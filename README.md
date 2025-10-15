@@ -3,7 +3,8 @@ This Tableau project analyzes employee demographics, salary, and performance tre
 Created interactive dashboards using Tableau Public to visualize and present results effectively
 
 
-🔗 **View Interactive Dashboard:** [https://public.tableau.com/views/HRDashboard1_17587121734060/HRdashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link](https://public.tableau.com/views/HRDataAnalysisDashboard/Overview)
+🔗 **View Interactive Dashboard:** [](https://public.tableau.com/views/HRDashboard1_17587121734060/HRdashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
 
 ## Project Overview
 - **Tool Used:** Tableau Public
